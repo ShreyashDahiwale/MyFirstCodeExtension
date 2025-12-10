@@ -14,7 +14,7 @@
   "contributes": {
     "commands": [{
       "command": "testextension-for-me.helloWorld",
-      "title": "Hello World"
+      "title": "Hello Shreyash"
     }]
   },
   "scripts": {
